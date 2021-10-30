@@ -6,4 +6,7 @@
   * AArch64
   * RISC-V
 * CPU Specific Things
+* Bugs
+  * x86
+  * x86-64
 * Misc.
