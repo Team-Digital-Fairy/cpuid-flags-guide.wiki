@@ -3,7 +3,7 @@
   * [x86](https://github.com/Team-Digital-Fairy/cpuid-flags-guide/wiki/x86-CPU-Feature-Flags)
   * [x86-64](https://github.com/Team-Digital-Fairy/cpuid-flags-guide/wiki/x86_64-Feature-Flags)
   * ARM
-  * AArch64
+  * [AArch64](https://github.com/Team-Digital-Fairy/cpuid-flags-guide/wiki/AArch64-CPU-Feature-Flags)
   * RISC-V
 * CPU Specific Things
 * Bugs
