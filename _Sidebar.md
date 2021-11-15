@@ -8,6 +8,6 @@
 * CPU Specific Things
   * Under Construction...
 * Bugs
-  * x86
+  * [x86](https://github.com/Team-Digital-Fairy/cpuid-flags-guide/wiki/x86-bug-flag)
   * x86-64
 * Misc.
